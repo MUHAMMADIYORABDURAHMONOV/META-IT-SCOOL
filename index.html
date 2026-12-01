@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="META IT SCHOOL — Zamonaviy dasturlash, dizayn, sun'iy intellekt va kiberxavfsizlik o'quv markazi." />
+  <title>META IT SCHOOL — Kelajagingni IT bilan yarat!</title>
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Custom CSS & Responsive CSS -->
+  <link rel="stylesheet" href="./style.css" />
+  <link rel="stylesheet" href="./responsive.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="site-header sticky-top">
+    <nav class="navbar navbar-expand-xl meta-navbar py-3">
+      <div class="container">
+        <a class="navbar-brand meta-brand d-flex align-items-center gap-2" href="#home">
+          <span class="brand-badge">
+            <i class="bi bi-cpu-fill"></i>
+          </span>
+          <span class="brand-text">META <span>IT SCHOOL</span></span>
+        </a>
+
+        <button
+          class="navbar-toggler meta-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#metaNavbarContent"
+          aria-controls="metaNavbarContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="metaNavbarContent">
+          <ul class="navbar-nav mx-auto align-items-xl-center gap-xl-1 my-3 my-xl-0">
+            <li class="nav-item">
+              <a class="nav-link meta-nav-link active" href="#home" data-i18n="nav.home">Bosh sahifa</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link meta-nav-link" href="#about" data-i18n="nav.about">Biz haqimizda</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link meta-nav-link" href="#courses" data-i18n="nav.courses">Kurslar</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link meta-nav-link" href="#teachers" data-i18n="nav.teachers">Ustozlar</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link meta-nav-link" href="#results" data-i18n="nav.results">Natijalar</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link meta-nav-link" href="#blog" data-i18n="nav.blog">Blog</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link meta-nav-link" href="#contact" data-i18n="nav.contact">Aloqa</a>
+            </li>
+          </ul>
+
+          <div class="nav-actions d-flex flex-wrap align-items-center gap-2">
+            <div class="lang-selector-wrap">
+              <label for="languageSelect" class="visually-hidden" data-i18n="nav.langLabel">Tilni tanlang</label>
+              <select id="languageSelect" class="form-select form-select-sm meta-select" aria-label="Language selector">
+                <option value="uz">O‘zbek</option>
+                <option value="en">English</option>
+                <option value="ru">Русский</option>
+              </select>
+            </div>
+
+            <button
+              type="button"
+              id="themeToggleBtn"
+              class="btn btn-sm meta-icon-btn"
+              title="Tun / Kun rejimi"
+              aria-label="Toggle dark or light mode"
+            >
+              <i class="bi bi-sun-fill" id="themeIcon"></i>
+            </button>
+
+            <button
+              type="button"
+              class="btn btn-sm btn-outline-meta"
+              data-bs-toggle="modal"
+              data-bs-target="#loginModal"
+              data-i18n="nav.login"
+            >
+              Kirish
+            </button>
+
+            <button
+              type="button"
+              class="btn btn-sm btn-primary-meta"
+              data-bs-toggle="modal"
+              data-bs-target="#registerModal"
+              data-i18n="nav.register"
+            >
+              Ro‘yxatdan o‘tish
+            </button>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO / BOSH SAHIFA -->
+    <section id="home" class="hero-section position-relative overflow-hidden">
+      <div class="hero-glow hero-glow-blue"></div>
+      <div class="hero-glow hero-glow-purple"></div>
+      <div class="container position-relative py-5">
+        <div class="row align-items-center g-5 py-lg-4">
+          <div class="col-lg-7">
+            <div class="hero-pill d-inline-flex align-items-center gap-2 mb-3">
+              <i class="bi bi-sparkles"></i>
+              <span data-i18n="hero.badge">META IT SCHOOL • Zamonaviy IT Akademiya</span>
+            </div>
+
+            <h1 class="hero-title mb-4" data-i18n="hero.title">Kelajagingni IT bilan yarat!</h1>
+
+            <p class="hero-subtitle mb-4" data-i18n="hero.subtitle">
+              Zamonaviy kasblarni professional ustozlardan o‘rgan va kelajaging sari birinchi qadamni tashla.
+            </p>
+
+            <div class="d-flex flex-wrap gap-3 mb-5">
+              <a href="#courses" class="btn btn-primary-meta btn-lg px-4" data-i18n="hero.btnCourses">
+                Kurslarni ko‘rish
+              </a>
+              <button
+                type="button"
+                class="btn btn-outline-meta btn-lg px-4"
+                data-bs-toggle="modal"
+                data-bs-target="#consultationModal"
+                data-i18n="hero.btnConsult"
+              >
+                Bepul konsultatsiya olish
+              </button>
+            </div>
+
+            <div class="row g-3 hero-highlights">
+              <div class="col-sm-4">
+                <div class="mini-stat-box">
+                  <div class="mini-stat-value">24+</div>
+                  <div class="mini-stat-label" data-i18n="hero.stat1">Amaliy IT kurslar</div>
+                </div>
+              </div>
+              <div class="col-sm-4">
+                <div class="mini-stat-box">
+                  <div class="mini-stat-value">100%</div>
+                  <div class="mini-stat-label" data-i18n="hero.stat2">Real loyihalar amaliyoti</div>
+                </div>
+              </div>
+              <div class="col-sm-4">
+                <div class="mini-stat-box">
+                  <div class="mini-stat-value">Mentor</div>
+                  <div class="mini-stat-label" data-i18n="hero.stat3">Doimiy ustoz yordami</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-5">
+            <div class="hero-banner-card">
+              <div class="hero-image-frame">
+                <img
+                  src="images/hero-it-school.jpg"
+                  alt="META IT SCHOOL dasturlash va zamonaviy IT ta'lim banneri"
+                  class="img-fluid w-100 h-100 object-fit-cover"
+                  data-fallback="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=80"
+                />
+              </div>
+              <div class="hero-floating-card mt-3 p-3 d-flex align-items-center justify-content-between gap-3">
+                <div>
+                  <div class="fw-bold small text-uppercase text-info" data-i18n="hero.cardTag">Amaliy muhit</div>
+                  <div class="fw-semibold" data-i18n="hero.cardTitle">Kod yozish, kod-revyu va portfolio</div>
+                </div>
+                <span class="badge-icon-circle">
+                  <i class="bi bi-code-slash"></i>
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BIZ HAQIMIZDA -->
+    <section id="about" class="section-padding">
+      <div class="container">
+        <div class="section-header text-center mx-auto mb-5">
+          <span class="section-kicker" data-i18n="about.kicker">BIZ HAQIMIZDA</span>
+          <h2 class="section-title" data-i18n="about.title">Nima uchun aynan META IT SCHOOL?</h2>
+          <p class="section-desc" data-i18n="about.desc">
+            Biz nazariyani quruq yodlatmaymiz — har bir modul real loyihalar, zamonaviy texnologiyalar va mentorlar nazorati bilan mustahkamlanadi.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-3">
+            <div class="feature-card h-100">
+              <div class="feature-icon"><i class="bi bi-laptop-code"></i></div>
+              <h3 class="feature-title" data-i18n="about.f1Title">Amaliy dasturlash</h3>
+              <p class="feature-text" data-i18n="about.f1Text">
+                Darslarning asosiy qismi kod yozish, muammolarni tahlil qilish va tayyor loyihalar yaratishga bag‘ishlanadi.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3">
+            <div class="feature-card h-100">
+              <div class="feature-icon"><i class="bi bi-person-check"></i></div>
+              <h3 class="feature-title" data-i18n="about.f2Title">Tajribali ustozlar</h3>
+              <p class="feature-text" data-i18n="about.f2Text">
+                Amaliy tajribaga ega dasturchilar, dizaynerlar va muhandislar har bir o‘quvchi bilan yaqindan ishlaydi.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3">
+            <div class="feature-card h-100">
+              <div class="feature-icon"><i class="bi bi-kanban"></i></div>
+              <h3 class="feature-title" data-i18n="about.f3Title">Kuchli portfolio</h3>
+              <p class="feature-text" data-i18n="about.f3Text">
+                Kurs yakunida GitHub va shaxsiy portfoliongizda ish beruvchilarga ko‘rsatish mumkin bo‘lgan loyihalar bo‘ladi.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3">
+            <div class="feature-card h-100">
+              <div class="feature-icon"><i class="bi bi-briefcase"></i></div>
+              <h3 class="feature-title" data-i18n="about.f4Title">Karyera ko‘magi</h3>
+              <p class="feature-text" data-i18n="about.f4Text">
+                Rezyume tayyorlash, suhbatga tayyorgarlik va bozor talablariga mos ko‘nikmalarni rivojlantirishga yordam beramiz.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KURSLAR + QIDIRUV VA FILTRLASH -->
+    <section id="courses" class="section-padding section-alt">
+      <div class="container">
+        <div class="section-header text-center mx-auto mb-5">
+          <span class="section-kicker" data-i18n="courses.kicker">O‘QUV DASTURLARI</span>
+          <h2 class="section-title" data-i18n="courses.title">Barcha IT kurslar</h2>
+          <p class="section-desc" data-i18n="courses.desc">
+            24 ta yo‘nalishdan o‘zingizga mos kursni tanlang, dasturi bilan tanishing va ro‘yxatdan o‘ting.
+          </p>
+        </div>
+
+        <!-- QIDIRUV VA FILTR PANELI -->
+        <div class="filter-panel p-4 rounded-4 mb-4">
+          <div class="row g-3 align-items-end">
+            <div class="col-lg-4">
+              <label for="courseSearchInput" class="form-label small fw-semibold" data-i18n="filter.searchLabel">
+                Kurs nomi bo‘yicha qidiruv
+              </label>
+              <div class="input-group">
+                <span class="input-group-text filter-addon"><i class="bi bi-search"></i></span>
+                <input
+                  type="text"
+                  id="courseSearchInput"
+                  class="form-control meta-input"
+                  placeholder="Masalan: Python, React, UI/UX..."
+                  data-i18n-placeholder="filter.searchPlaceholder"
+                />
+              </div>
+            </div>
+
+            <div class="col-sm-6 col-lg-3">
+              <label for="courseCategorySelect" class="form-label small fw-semibold" data-i18n="filter.categoryLabel">
+                Kategoriya
+              </label>
+              <select id="courseCategorySelect" class="form-select meta-input">
+                <option value="all" data-i18n="filter.catAll">Barcha kategoriyalar</option>
+                <option value="web" data-i18n="filter.catWeb">Web Development</option>
+                <option value="programming" data-i18n="filter.catProg">Programming</option>
+                <option value="design" data-i18n="filter.catDesign">Design</option>
+                <option value="mobile" data-i18n="filter.catMobile">Mobile Development</option>
+                <option value="security-ai-data" data-i18n="filter.catData">Security, AI & Data</option>
+                <option value="basics-games-tools" data-i18n="filter.catOther">Basics, Games & Git</option>
+              </select>
+            </div>
+
+            <div class="col-sm-6 col-lg-2">
+              <label for="courseLevelSelect" class="form-label small fw-semibold" data-i18n="filter.levelLabel">
+                Daraja
+              </label>
+              <select id="courseLevelSelect" class="form-select meta-input">
+                <option value="all" data-i18n="filter.levelAll">Barcha darajalar</option>
+                <option value="beginner" data-i18n="filter.levelBeginner">Boshlang‘ich</option>
+                <option value="intermediate" data-i18n="filter.levelIntermediate">O‘rta</option>
+                <option value="advanced" data-i18n="filter.levelAdvanced">Yuqori</option>
+              </select>
+            </div>
+
+            <div class="col-sm-8 col-lg-2">
+              <label for="courseSortSelect" class="form-label small fw-semibold" data-i18n="filter.sortLabel">
+                Narx bo‘yicha saralash
+              </label>
+              <select id="courseSortSelect" class="form-select meta-input">
+                <option value="default" data-i18n="filter.sortDefault">Standart tartib</option>
+                <option value="price-asc" data-i18n="filter.sortAsc">Arzondan qimmatga</option>
+                <option value="price-desc" data-i18n="filter.sortDesc">Qimmatdan arzonga</option>
+              </select>
+            </div>
+
+            <div class="col-sm-4 col-lg-1 d-grid">
+              <button
+                type="button"
+                id="resetFiltersBtn"
+                class="btn btn-outline-meta"
+                title="Filterni tozalash"
+                data-i18n="filter.reset"
+              >
+                Tozalash
+              </button>
+            </div>
+          </div>
+
+          <div class="d-flex flex-wrap justify-content-between align-items-center mt-3 pt-3 border-top border-secondary-subtle small">
+            <span id="coursesCountText" class="text-secondary-emphasis fw-medium">24 ta kurs ko‘rsatilmoqda</span>
+          </div>
+        </div>
+
+        <!-- KURSLAR KARTOCHKALARI KONTEYNERI -->
+        <div id="coursesGrid" class="row g-4"></div>
+
+        <!-- KURS TOPILMAGANDA XABAR -->
+        <div id="noCoursesMessage" class="empty-state-box text-center p-5 rounded-4 mt-4 d-none">
+          <i class="bi bi-folder-x fs-1 mb-3 d-block"></i>
+          <h3 class="h5 fw-bold mb-2" data-i18n="filter.emptyTitle">Mos kurs topilmadi</h3>
+          <p class="mb-3" data-i18n="filter.emptyDesc">Qidiruv so‘zini yoki filtr parametrlarini o‘zgartirib ko‘ring.</p>
+          <button type="button" id="emptyResetBtn" class="btn btn-primary-meta" data-i18n="filter.reset">
+            Tozalash
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- USTOZLAR -->
+    <section id="teachers" class="section-padding">
+      <div class="container">
+        <div class="section-header text-center mx-auto mb-5">
+          <span class="section-kicker" data-i18n="teachers.kicker">MENTORLAR JAMOASI</span>
+          <h2 class="section-title" data-i18n="teachers.title">Bizning ustozlar</h2>
+          <p class="section-desc" data-i18n="teachers.desc">
+            Amaliy tajribaga ega mutaxassislar har bir darsda murakkab mavzularni sodda va tushunarli tilda o‘rgatadi.
+          </p>
+        </div>
+
+        <div id="teachersGrid" class="row g-4"></div>
+      </div>
+    </section>
+
+    <!-- O‘QUVCHILAR NATIJALARI -->
+    <section id="results" class="section-padding section-alt">
+      <div class="container">
+        <div class="section-header text-center mx-auto mb-5">
+          <span class="section-kicker" data-i18n="results.kicker">NAMUNAVIY KO‘RSATKICHLAR</span>
+          <h2 class="section-title" data-i18n="results.title">O‘quvchilar natijalari</h2>
+          <p class="section-desc" data-i18n="results.desc">
+            Quyidagi ko‘rsatkichlar namuna tariqasida keltirilgan bo‘lib, o‘quv jarayoni va loyiha yo‘nalishlarini aks ettiradi.
+          </p>
+          <div class="sample-disclaimer mt-2">
+            <i class="bi bi-info-circle me-1"></i>
+            <span data-i18n="results.sampleNote">
+              Diqqat: Ushbu bo‘limdagi raqamlar namuna sifatida berilgan va haqiqiy rasmiy statistika hisoblanmaydi.
+            </span>
+          </div>
+        </div>
+
+        <div class="row g-4 mb-5">
+          <div class="col-sm-6 col-lg-3">
+            <div class="stat-card text-center h-100">
+              <div class="stat-icon mx-auto mb-3"><i class="bi bi-mortarboard-fill"></i></div>
+              <div class="stat-number">1,250+</div>
+              <div class="stat-label" data-i18n="results.graduated">Bitiruvchilar soni (namuna)</div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-3">
+            <div class="stat-card text-center h-100">
+              <div class="stat-icon mx-auto mb-3"><i class="bi bi-people-fill"></i></div>
+              <div class="stat-number">420+</div>
+              <div class="stat-label" data-i18n="results.studying">O‘qitilayotgan o‘quvchilar (namuna)</div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-3">
+            <div class="stat-card text-center h-100">
+              <div class="stat-icon mx-auto mb-3"><i class="bi bi-collection-play-fill"></i></div>
+              <div class="stat-number">24</div>
+              <div class="stat-label" data-i18n="results.coursesCount">Kurslar soni</div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-3">
+            <div class="stat-card text-center h-100">
+              <div class="stat-icon mx-auto mb-3"><i class="bi bi-award-fill"></i></div>
+              <div class="stat-number">78%</div>
+              <div class="stat-label" data-i18n="results.employed">Ishga joylashgan bitiruvchilar (namuna)</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- O‘QUVCHILAR LOYIHALARI -->
+        <div class="mb-3">
+          <h3 class="h4 fw-bold mb-4" data-i18n="results.projectsTitle">O‘quvchilar loyihalari (namuna)</h3>
+        </div>
+        <div id="studentProjectsGrid" class="row g-4"></div>
+      </div>
+    </section>
+
+    <!-- O‘QUVCHILAR FIKRLARI -->
+    <section id="testimonials" class="section-padding">
+      <div class="container">
+        <div class="section-header text-center mx-auto mb-5">
+          <span class="section-kicker" data-i18n="reviews.kicker">FIKRLAR VA TAASSUROTLAR</span>
+          <h2 class="section-title" data-i18n="reviews.title">O‘quvchilar fikrlari</h2>
+          <p class="section-desc" data-i18n="reviews.desc">
+            Kurslarimizda tahsil olgan o‘quvchilarning o‘quv jarayoni va amaliy mashg‘ulotlar haqidagi fikrlari.
+          </p>
+        </div>
+
+        <div id="reviewsGrid" class="row g-4"></div>
+      </div>
+    </section>
+
+    <!-- BLOG VA YANGILIKLAR -->
+    <section id="blog" class="section-padding section-alt">
+      <div class="container">
+        <div class="section-header text-center mx-auto mb-5">
+          <span class="section-kicker" data-i18n="blog.kicker">MAQOLALAR VA YANGILIKLAR</span>
+          <h2 class="section-title" data-i18n="blog.title">Blog va yangiliklar</h2>
+          <p class="section-desc" data-i18n="blog.desc">
+            Dasturlashni boshlash, texnologiyalar farqi, sun’iy intellekt va IT karyerasi haqida foydali maqolalar.
+          </p>
+        </div>
+
+        <div id="blogGrid" class="row g-4"></div>
+      </div>
+    </section>
+
+    <!-- FAQ — SAVOL-JAVOB -->
+    <section id="faq" class="section-padding">
+      <div class="container">
+        <div class="section-header text-center mx-auto mb-5">
+          <span class="section-kicker" data-i18n="faq.kicker">SAVOL-JAVOB</span>
+          <h2 class="section-title" data-i18n="faq.title">Ko‘p beriladigan savollar</h2>
+          <p class="section-desc" data-i18n="faq.desc">
+            O‘qish tartibi, boshlang‘ich bilimlar, konsultatsiya va sertifikatlar bo‘yicha asosiy javoblar.
+          </p>
+        </div>
+
+        <div class="row justify-content-center">
+          <div class="col-lg-9">
+            <div class="accordion meta-accordion" id="faqAccordion"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ALOQA BO‘LIMI -->
+    <section id="contact" class="section-padding section-alt">
+      <div class="container">
+        <div class="section-header text-center mx-auto mb-5">
+          <span class="section-kicker" data-i18n="contact.kicker">BOG‘LANISH</span>
+          <h2 class="section-title" data-i18n="contact.title">Biz bilan aloqa</h2>
+          <p class="section-desc" data-i18n="contact.desc">
+            Savollaringiz bormi? Bizga xabar yuboring yoki aloqa ma’lumotlari orqali bog‘laning.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-5">
+            <div class="contact-info-card h-100 p-4 rounded-4">
+              <h3 class="h5 fw-bold mb-4" data-i18n="contact.infoTitle">Aloqa ma’lumotlari</h3>
+
+              <div class="contact-item d-flex align-items-start gap-3 mb-3">
+                <div class="contact-icon"><i class="bi bi-telephone-fill"></i></div>
+                <div>
+                  <div class="small text-secondary-emphasis" data-i18n="contact.phoneLabel">Telefon raqam</div>
+                  <a href="tel:+998900000000" class="contact-link fw-semibold">+998 (90) 000-00-00</a>
+                </div>
+              </div>
+
+              <div class="contact-item d-flex align-items-start gap-3 mb-3">
+                <div class="contact-icon"><i class="bi bi-envelope-fill"></i></div>
+                <div>
+                  <div class="small text-secondary-emphasis" data-i18n="contact.emailLabel">Email</div>
+                  <a href="mailto:info@metaitschool.uz" class="contact-link fw-semibold">info@metaitschool.uz</a>
+                </div>
+              </div>
+
+              <div class="contact-item d-flex align-items-start gap-3 mb-4">
+                <div class="contact-icon"><i class="bi bi-geo-alt-fill"></i></div>
+                <div>
+                  <div class="small text-secondary-emphasis" data-i18n="contact.addressLabel">Manzil</div>
+                  <div class="fw-semibold" data-i18n="contact.addressPlaceholder">
+                    Manzil ko‘rsatilmagan (Google Maps joylashtirish uchun tayyor blok)
+                  </div>
+                </div>
+              </div>
+
+              <!-- Google Maps joylashtirish konteyneri (haqiqiy manzil kiritilgach iframe ulash mumkin) -->
+              <div id="googleMapContainer" class="map-placeholder-box p-3 rounded-3 mb-4">
+                <div class="d-flex align-items-center gap-2 fw-semibold small mb-1">
+                  <i class="bi bi-map-fill"></i>
+                  <span data-i18n="contact.mapTitle">Google Maps joylashtirish maydoni</span>
+                </div>
+                <p class="small mb-0 opacity-75" data-i18n="contact.mapDesc">
+                  Aniq manzil tasdiqlangach, shu blok ichiga Google Maps embed xaritasi joylashtiriladi.
+                </p>
+              </div>
+
+              <div>
+                <div class="small fw-semibold mb-2" data-i18n="contact.socialsLabel">Ijtimoiy tarmoqlar</div>
+                <div class="d-flex gap-2">
+                  <a href="https://t.me" target="_blank" rel="noopener noreferrer" class="social-circle-btn" aria-label="Telegram">
+                    <i class="bi bi-telegram"></i>
+                  </a>
+                  <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-circle-btn" aria-label="Instagram">
+                    <i class="bi bi-instagram"></i>
+                  </a>
+                  <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="social-circle-btn" aria-label="YouTube">
+                    <i class="bi bi-youtube"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="contact-form-card h-100 p-4 p-md-5 rounded-4">
+              <h3 class="h5 fw-bold mb-4" data-i18n="contact.formTitle">Xabar yuborish</h3>
+
+              <form id="contactForm" novalidate>
+                <div class="mb-3">
+                  <label for="contactName" class="form-label fw-medium" data-i18n="contact.nameLabel">Ism</label>
+                  <input type="text" id="contactName" class="form-control meta-input" required />
+                  <div class="invalid-feedback" data-i18n="validation.nameRequired">Iltimos, ismingizni kiriting.</div>
+                </div>
+
+                <div class="mb-3">
+                  <label for="contactEmail" class="form-label fw-medium" data-i18n="contact.emailFieldLabel">Email</label>
+                  <input type="email" id="contactEmail" class="form-control meta-input" required />
+                  <div class="invalid-feedback" data-i18n="validation.emailInvalid">To‘g‘ri email manzil kiriting.</div>
+                </div>
+
+                <div class="mb-4">
+                  <label for="contactMessage" class="form-label fw-medium" data-i18n="contact.messageLabel">Xabar</label>
+                  <textarea id="contactMessage" rows="5" class="form-control meta-input" required></textarea>
+                  <div class="invalid-feedback" data-i18n="validation.messageRequired">Xabar matnini kiriting.</div>
+                </div>
+
+                <button type="submit" class="btn btn-primary-meta px-4 py-2" data-i18n="contact.sendBtn">
+                  Yuborish
+                </button>
+
+                <div id="contactFormAlert" class="alert alert-success mt-3 d-none" role="alert"></div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer pt-5 pb-4">
+    <div class="container">
+      <div class="row g-4 pb-4 border-bottom border-secondary-subtle">
+        <div class="col-lg-4">
+          <a class="navbar-brand meta-brand d-inline-flex align-items-center gap-2 mb-3" href="#home">
+            <span class="brand-badge">
+              <i class="bi bi-cpu-fill"></i>
+            </span>
+            <span class="brand-text">META <span>IT SCHOOL</span></span>
+          </a>
+          <p class="footer-desc mb-3" data-i18n="footer.about">
+            Zamonaviy kasblarni amaliyot orqali o‘rgatuvchi IT o‘quv markazi. Kod yozing, loyihalar yarating va kelajagingizni quring.
+          </p>
+          <div class="d-flex gap-2">
+            <a href="https://t.me" target="_blank" rel="noopener noreferrer" class="social-circle-btn" aria-label="Telegram">
+              <i class="bi bi-telegram"></i>
+            </a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-circle-btn" aria-label="Instagram">
+              <i class="bi bi-instagram"></i>
+            </a>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="social-circle-btn" aria-label="YouTube">
+              <i class="bi bi-youtube"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-2">
+          <h4 class="footer-heading mb-3" data-i18n="footer.sections">Sayt bo‘limlari</h4>
+          <ul class="list-unstyled footer-links">
+            <li><a href="#home" data-i18n="nav.home">Bosh sahifa</a></li>
+            <li><a href="#about" data-i18n="nav.about">Biz haqimizda</a></li>
+            <li><a href="#courses" data-i18n="nav.courses">Kurslar</a></li>
+            <li><a href="#teachers" data-i18n="nav.teachers">Ustozlar</a></li>
+            <li><a href="#results" data-i18n="nav.results">Natijalar</a></li>
+            <li><a href="#blog" data-i18n="nav.blog">Blog</a></li>
+            <li><a href="#contact" data-i18n="nav.contact">Aloqa</a></li>
+          </ul>
+        </div>
+
+        <div class="col-sm-6 col-lg-3">
+          <h4 class="footer-heading mb-3" data-i18n="footer.popularCourses">Mashhur kurslar</h4>
+          <ul class="list-unstyled footer-links">
+            <li><a href="#courses" class="footer-course-jump" data-course-search="Frontend Development">Frontend Development</a></li>
+            <li><a href="#courses" class="footer-course-jump" data-course-search="Backend Development">Backend Development</a></li>
+            <li><a href="#courses" class="footer-course-jump" data-course-search="Full Stack Development">Full Stack Development</a></li>
+            <li><a href="#courses" class="footer-course-jump" data-course-search="Python Programming">Python Programming</a></li>
+            <li><a href="#courses" class="footer-course-jump" data-course-search="UI/UX Design">UI/UX Design</a></li>
+            <li><a href="#courses" class="footer-course-jump" data-course-search="Artificial Intelligence">Artificial Intelligence</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3">
+          <h4 class="footer-heading mb-3" data-i18n="footer.contactInfo">Aloqa ma’lumotlari</h4>
+          <ul class="list-unstyled footer-links">
+            <li><i class="bi bi-telephone me-2"></i>+998 (90) 000-00-00</li>
+            <li><i class="bi bi-envelope me-2"></i>info@metaitschool.uz</li>
+            <li>
+              <i class="bi bi-geo-alt me-2"></i>
+              <span data-i18n="contact.addressPlaceholder">Manzil ko‘rsatilmagan</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-4 d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 small footer-bottom">
+        <div data-i18n="footer.copyright">© 2026 META IT SCHOOL. Barcha huquqlar himoyalangan.</div>
+        <div data-i18n="footer.demoNote">Demo rejim: ma’lumotlar brauzer localStorage xotirasida saqlanadi.</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- KURS BATAFSIL MODAL -->
+  <div class="modal fade" id="courseDetailModal" tabindex="-1" aria-labelledby="courseDetailModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content meta-modal">
+        <div class="modal-header border-secondary-subtle">
+          <h5 class="modal-title fw-bold" id="courseDetailModalLabel">Kurs tafsilotlari</h5>
+          <button type="button" class="btn-close meta-close-btn" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body" id="courseDetailModalBody"></div>
+        <div class="modal-footer border-secondary-subtle justify-content-between">
+          <button type="button" class="btn btn-outline-meta" data-bs-dismiss="modal" data-i18n="modal.close">Yopish</button>
+          <button type="button" id="modalEnrollCourseBtn" class="btn btn-primary-meta" data-i18n="course.enrollBtn">
+            Kursga yozilish
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BLOG MAQOLA MODAL -->
+  <div class="modal fade" id="blogDetailModal" tabindex="-1" aria-labelledby="blogDetailModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content meta-modal">
+        <div class="modal-header border-secondary-subtle">
+          <h5 class="modal-title fw-bold" id="blogDetailModalLabel">Maqola</h5>
+          <button type="button" class="btn-close meta-close-btn" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body" id="blogDetailModalBody"></div>
+        <div class="modal-footer border-secondary-subtle">
+          <button type="button" class="btn btn-primary-meta" data-bs-dismiss="modal" data-i18n="modal.close">Yopish</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- RO‘YXATDAN O‘TISH MODAL -->
+  <div class="modal fade" id="registerModal" tabindex="-1" aria-labelledby="registerModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content meta-modal">
+        <div class="modal-header border-secondary-subtle">
+          <h5 class="modal-title fw-bold" id="registerModalLabel" data-i18n="reg.title">Ro‘yxatdan o‘tish</h5>
+          <button type="button" class="btn-close meta-close-btn" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <form id="registerForm" novalidate>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label for="regFirstName" class="form-label fw-medium" data-i18n="reg.firstName">Ism</label>
+                <input type="text" id="regFirstName" class="form-control meta-input" required />
+                <div class="invalid-feedback" data-i18n="validation.firstNameRequired">Ismni kiriting.</div>
+              </div>
+
+              <div class="col-md-6">
+                <label for="regLastName" class="form-label fw-medium" data-i18n="reg.lastName">Familiya</label>
+                <input type="text" id="regLastName" class="form-control meta-input" required />
+                <div class="invalid-feedback" data-i18n="validation.lastNameRequired">Familiyani kiriting.</div>
+              </div>
+
+              <div class="col-md-6">
+                <label for="regPhone" class="form-label fw-medium" data-i18n="reg.phone">Telefon raqam</label>
+                <input type="tel" id="regPhone" class="form-control meta-input" placeholder="+998 90 123 45 67" required />
+                <div class="invalid-feedback" data-i18n="validation.phoneInvalid">Telefon raqamni to‘g‘ri kiriting.</div>
+              </div>
+
+              <div class="col-md-6">
+                <label for="regEmail" class="form-label fw-medium" data-i18n="reg.email">Email</label>
+                <input type="email" id="regEmail" class="form-control meta-input" placeholder="name@example.com" required />
+                <div class="invalid-feedback" data-i18n="validation.emailInvalid">To‘g‘ri email kiriting.</div>
+              </div>
+
+              <div class="col-md-6">
+                <label for="regPassword" class="form-label fw-medium" data-i18n="reg.password">Parol</label>
+                <input type="password" id="regPassword" class="form-control meta-input" minlength="6" required />
+                <div class="invalid-feedback" data-i18n="validation.passwordMin">Parol kamida 6 belgidan iborat bo‘lsin.</div>
+              </div>
+
+              <div class="col-md-6">
+                <label for="regPasswordConfirm" class="form-label fw-medium" data-i18n="reg.passwordConfirm">
+                  Parolni takrorlash
+                </label>
+                <input type="password" id="regPasswordConfirm" class="form-control meta-input" minlength="6" required />
+                <div class="invalid-feedback" data-i18n="validation.passwordMismatch">Parollar bir xil bo‘lishi kerak.</div>
+              </div>
+
+              <div class="col-12">
+                <label for="regCourseSelect" class="form-label fw-medium" data-i18n="reg.course">Kurs tanlash</label>
+                <select id="regCourseSelect" class="form-select meta-input" required></select>
+                <div class="invalid-feedback" data-i18n="validation.courseRequired">Kursni tanlang.</div>
+              </div>
+            </div>
+
+            <div id="registerAlert" class="alert mt-3 d-none" role="alert"></div>
+
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mt-4">
+              <button type="button" id="switchToLoginBtn" class="btn btn-link p-0 text-decoration-none" data-i18n="reg.haveAccount">
+                Akkauntingiz bormi? Kirish
+              </button>
+              <button type="submit" class="btn btn-primary-meta px-4" data-i18n="reg.submitBtn">
+                Ro‘yxatdan o‘tish
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- LOGIN / KIRISH MODAL -->
+  <div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content meta-modal">
+        <div class="modal-header border-secondary-subtle">
+          <h5 class="modal-title fw-bold" id="loginModalLabel" data-i18n="login.title">Kirish</h5>
+          <button type="button" class="btn-close meta-close-btn" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <form id="loginForm" novalidate>
+            <div class="mb-3">
+              <label for="loginIdentifier" class="form-label fw-medium" data-i18n="login.identifier">
+                Email yoki telefon
+              </label>
+              <input type="text" id="loginIdentifier" class="form-control meta-input" required />
+              <div class="invalid-feedback" data-i18n="validation.identifierRequired">Email yoki telefon raqamni kiriting.</div>
+            </div>
+
+            <div class="mb-3">
+              <label for="loginPassword" class="form-label fw-medium" data-i18n="login.password">Parol</label>
+              <div class="input-group">
+                <input type="password" id="loginPassword" class="form-control meta-input" required />
+                <button
+                  type="button"
+                  id="toggleLoginPasswordBtn"
+                  class="btn btn-outline-meta"
+                  aria-label="Show or hide password"
+                  title="Parolni ko‘rsatish / yashirish"
+                >
+                  <i class="bi bi-eye" id="loginPasswordIcon"></i>
+                </button>
+                <div class="invalid-feedback" data-i18n="validation.passwordRequired">Parolni kiriting.</div>
+              </div>
+            </div>
+
+            <div id="loginAlert" class="alert mt-3 d-none" role="alert"></div>
+
+            <button type="submit" class="btn btn-primary-meta w-100 py-2 mt-2" data-i18n="login.submitBtn">
+              Kirish
+            </button>
+
+            <div class="text-center mt-3">
+              <button type="button" id="switchToRegisterBtn" class="btn btn-link text-decoration-none" data-i18n="login.goRegister">
+                Hisobingiz yo‘qmi? Ro‘yxatdan o‘tish
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BEPUL KONSULTATSIYA MODAL -->
+  <div class="modal fade" id="consultationModal" tabindex="-1" aria-labelledby="consultationModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content meta-modal">
+        <div class="modal-header border-secondary-subtle">
+          <h5 class="modal-title fw-bold" id="consultationModalLabel" data-i18n="consult.title">Bepul konsultatsiya</h5>
+          <button type="button" class="btn-close meta-close-btn" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <form id="consultationForm" novalidate>
+            <div class="mb-3">
+              <label for="consultName" class="form-label fw-medium" data-i18n="consult.name">Ism</label>
+              <input type="text" id="consultName" class="form-control meta-input" required />
+              <div class="invalid-feedback" data-i18n="validation.nameRequired">Iltimos, ismingizni kiriting.</div>
+            </div>
+
+            <div class="mb-3">
+              <label for="consultPhone" class="form-label fw-medium" data-i18n="consult.phone">Telefon raqam</label>
+              <input type="tel" id="consultPhone" class="form-control meta-input" placeholder="+998 90 123 45 67" required />
+              <div class="invalid-feedback" data-i18n="validation.phoneInvalid">Telefon raqamni to‘g‘ri kiriting.</div>
+            </div>
+
+            <div class="mb-3">
+              <label for="consultCourseSelect" class="form-label fw-medium" data-i18n="consult.course">Qiziqayotgan kursi</label>
+              <select id="consultCourseSelect" class="form-select meta-input" required></select>
+              <div class="invalid-feedback" data-i18n="validation.courseRequired">Kursni tanlang.</div>
+            </div>
+
+            <div class="mb-3">
+              <label for="consultTime" class="form-label fw-medium" data-i18n="consult.time">O‘zi uchun qulay vaqt</label>
+              <input type="text" id="consultTime" class="form-control meta-input" placeholder="Masalan: Dushanba-Chorshanba, 15:00-18:00" required />
+              <div class="invalid-feedback" data-i18n="validation.timeRequired">Qulay vaqtni kiriting.</div>
+            </div>
+
+            <div id="consultationAlert" class="alert alert-success mt-3 d-none" role="alert"></div>
+
+            <button type="submit" class="btn btn-primary-meta w-100 py-2 mt-2" data-i18n="consult.submitBtn">
+              Yuborish
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- jQuery & Bootstrap 5 JS -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Custom JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>

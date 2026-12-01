@@ -1,0 +1,174 @@
+/* ==========================================================================
+   META IT SCHOOL — Responsiv dizayn qoidalari (responsive.css)
+   Telefon, Planshet, Noutbuk va Kompyuter ekranlari uchun moslashuvchanlik
+   ========================================================================== */
+
+/* Katta kompyuter va noutbuk ekranlari (1200px+) */
+@media (min-width: 1200px) {
+    .meta-navbar .navbar-collapse {
+      display: flex !important;
+      align-items: center;
+    }
+  
+    .nav-actions {
+      flex-wrap: nowrap !important;
+    }
+  }
+  
+  /* Noutbuk va kichik desktop ekranlar (992px - 1199.98px) */
+  @media (max-width: 1199.98px) {
+    .meta-navbar .navbar-collapse {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 1rem 1.25rem;
+      margin-top: 0.75rem;
+      box-shadow: var(--shadow-card);
+      max-height: calc(100vh - 96px);
+      overflow-y: auto;
+    }
+  
+    .meta-nav-link {
+      padding: 0.6rem 0.9rem !important;
+    }
+  
+    .meta-nav-link.active::after {
+      display: none;
+    }
+  
+    .nav-actions {
+      padding-top: 0.75rem;
+      border-top: 1px solid var(--border-color);
+    }
+  }
+  
+  /* Planshet ekranlari (768px - 991.98px) */
+  @media (max-width: 991.98px) {
+    html {
+      scroll-padding-top: 76px;
+    }
+  
+    .section-padding {
+      padding: 4rem 0;
+    }
+  
+    .hero-section {
+      padding-top: 1.75rem;
+      padding-bottom: 2.75rem;
+    }
+  
+    .hero-banner-card {
+      max-width: 620px;
+      margin: 0 auto;
+    }
+  
+    .teacher-avatar-wrap {
+      height: 215px;
+    }
+  }
+  
+  /* Mobil telefon ekranlari (576px - 767.98px) */
+  @media (max-width: 767.98px) {
+    html {
+      scroll-padding-top: 72px;
+    }
+  
+    .section-padding {
+      padding: 3.25rem 0;
+    }
+  
+    .meta-brand {
+      font-size: 1rem;
+    }
+  
+    .brand-badge {
+      width: 34px;
+      height: 34px;
+      font-size: 1rem;
+    }
+  
+    .hero-title {
+      font-size: 2.1rem;
+    }
+  
+    .hero-subtitle {
+      font-size: 1rem;
+    }
+  
+    .hero-section .btn-lg {
+      width: 100%;
+      text-align: center;
+    }
+  
+    .filter-panel {
+      padding: 1.15rem !important;
+    }
+  
+    .contact-form-card,
+    .contact-info-card {
+      padding: 1.35rem !important;
+    }
+  
+    .course-thumb-wrap {
+      height: 170px;
+    }
+  
+    .teacher-avatar-wrap {
+      height: 220px;
+    }
+  
+    .stat-number {
+      font-size: 1.7rem;
+    }
+  }
+  
+  /* Kichik mobil ekranlar (<= 575.98px) */
+  @media (max-width: 575.98px) {
+    .container {
+      padding-left: 1rem;
+      padding-right: 1rem;
+    }
+  
+    .nav-actions {
+      width: 100%;
+    }
+  
+    .lang-selector-wrap,
+    .meta-select {
+      flex: 1 1 auto;
+    }
+  
+    .nav-actions .btn-outline-meta,
+    .nav-actions .btn-primary-meta {
+      flex: 1 1 calc(50% - 0.5rem);
+      text-align: center;
+    }
+  
+    .course-card-body,
+    .blog-card-body,
+    .teacher-card-body,
+    .review-card,
+    .feature-card {
+      padding: 1.15rem;
+    }
+  
+    .course-price-row {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.15rem;
+    }
+  
+    .modal-dialog {
+      margin: 0.65rem;
+    }
+  }
+  
+  /* Elementlarning ekrandan tashqariga chiqishini oldini olish */
+  section,
+  header,
+  footer,
+  .row,
+  .card,
+  .modal-content {
+    max-width: 100%;
+  }
